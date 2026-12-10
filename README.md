@@ -1,6 +1,6 @@
 # Purchases
 
-A StoreKit 2 facade for in-app purchases and subscriptions — load products, purchase, restore, and observe entitlements from SwiftUI. No third-party SDK.
+A StoreKit 2 wrapper for in-app purchases and subscriptions — load products, purchase, restore, and observe entitlements from SwiftUI. No third-party SDK.
 
 [![Swift](https://img.shields.io/badge/Swift-6.2+-orange.svg)](https://swift.org)
 [![Platform](https://img.shields.io/badge/iOS-17%2B-blue.svg)](https://developer.apple.com/ios/)
@@ -21,7 +21,7 @@ A StoreKit 2 facade for in-app purchases and subscriptions — load products, pu
 .package(url: "https://github.com/anvyxhq/Purchases.git", branch: "main")
 ```
 
-> The latest tagged release predates the current `Anvyx*` module names, so depend on `main` until the next tagged release.
+> The latest tagged release uses the old module names, not the `Anvyx*` names. Use the `main` branch until the next tagged release.
 
 ## Usage
 
